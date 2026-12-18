@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-23T13:21:00Z",
+ "updated": "2026-12-18T18:32:00Z",
  "updatedNote": "Prices are closing prices from the date shown on each stock. Add a free Finnhub key in Settings for live prices.",
  "market": {
-  "mood": "Nervous",
-  "headline": "Friday was brutal: the S&P 500 fell 3.7% and the Nasdaq 5.3%. Futures are bouncing about 2% to 3% this morning, but one good morning doesn't mean the selling is over.",
+  "mood": "Upbeat",
+  "headline": "Big bounce this week. Chip stocks had their best two days since 2002, and stocks are up again Friday. The Fed is still raising rates though, so stay careful.",
   "points": [
-   "Last week: The S&P 500 lost 8.6%, its worst week since April 2025, and is now in a correction (10% or more below its high). The Nasdaq lost 10%, its worst week since 2020. Chip stocks fell about 11% on Friday alone.",
-   "Nvidia dropped 14% on Friday to $125.53 after Reuters said US regulators (the SEC) are looking at its accounting. California's attorney general also sent it a legal demand for records about where its chips ended up. Nothing has been proven yet.",
-   "Safe corners held up. Household goods stocks rose 0.7% on Friday and health care was about flat. The fear gauge (VIX) closed near 36, its highest since March, and is easing to about 32 this morning.",
-   "Rates: The 10-year US bond yield fell to about 4.92%. Traders still see about a 90% chance the Fed raises rates on Dec 9. This week is short: a big inflation report (PCE) and GDP come Wednesday, markets close Thursday for American Thanksgiving, and close early Friday."
+   "Thursday: the Nasdaq jumped 4.1%, the S&P 500 3.2% and the Dow 2.2%. By late Friday morning all three were up another 1.3% to 1.6%. The fear gauge (VIX) is down to about 20, from about 36 a month ago.",
+   "Chips led the way. Nvidia rose about 12% Thursday after reports that Anthropic is close to buying about $17 billion of its chips, and on hopes the US will let more chips be sold to China. But Nvidia still faces probes by the SEC, the Justice Department and several states, and it admitted weak internal money controls in its Dec 9 filing.",
+   "Rates: the Fed raised rates to 4.00% to 4.25% on Dec 9 and expects about two more hikes in 2027. The Bank of Canada also raised to 2.75%. US inflation is 3.7% a year. Higher rates usually weigh on stocks, especially pricey ones.",
+   "Next week is short: US GDP and the PCE inflation report (the Fed's favourite inflation number) come Wednesday Dec 23, US markets close early Dec 24 and are shut Dec 25. Today is also a huge options expiry day, which can make prices jumpy."
   ],
-  "plan": "Don't chase today's bounce. Wait to see if it holds past Wednesday's inflation report. If you add money, stick to small pieces of the calm Canadian halal fund and leave tech alone for now."
+  "plan": "Good week, but one big bounce after a crash is not a trend. If you add money, use small pieces in the calm halal funds or one steady name, use limit orders, and leave chip stocks alone until the probes and the rate path are clearer."
  },
  "stocks": [
   {
@@ -21,28 +21,28 @@
    "cur": "USD",
    "halal": 3,
    "halalNote": "Shariah-certified fund",
-   "price": 55.32,
-   "asOf": "Nov 17",
+   "price": 52.42,
+   "asOf": "Dec 11",
    "low52": 46.43,
    "high52": 61.42,
-   "pe": 27.7,
-   "beta": 1.09,
+   "pe": 24.6,
+   "beta": 1.1,
    "earn": null,
    "target": null,
    "stop": 6,
-   "signal": "wait",
+   "signal": "buy",
    "sum": "The simple, certified way to own about 220 halal US companies at once.",
    "why": [
     "One purchase spreads your money over many companies, so one bad stock hurts less.",
     "Certified halal, so there is no screening homework.",
-    "After last week's drop it is likely well below its high, which may look like a sale later."
+    "It was about 15% below its high on Dec 11, and the market has bounced hard since then. The calm, up days we were waiting for have now shown up."
    ],
    "risk": [
-    "The S&P 500 lost 8.6% last week and tech was hit hardest. Nvidia, Apple and Microsoft are big parts of this fund.",
-    "The fear gauge is still very high, and one up morning is not a trend.",
-    "I could not confirm a close after Nov 17, so the price shown is old and is likely a fair bit lower now. Check the live price in your app."
+    "Nvidia, Apple and Microsoft are big parts of this fund. Nvidia is still under several government probes.",
+    "The Fed expects more rate hikes next year, which can pull the whole market down again.",
+    "The newest close I could confirm is Dec 11 ($52.42). After this week's rally it is likely higher now, so check the live price in your app."
    ],
-   "todo": "Still the best long-term first purchase on this list, but keep waiting. Let Wednesday's inflation report pass and look for a few calm or up days in a row before a small first piece."
+   "todo": "Start a small first piece, about a quarter of what you plan to put in. Use a limit order (an order that only fills at your price or better) near the live price, and don't chase a big up day. Add the next pieces over the next few weeks, not all at once."
   },
   {
    "t": "WSHR",
@@ -52,8 +52,8 @@
    "cur": "CAD",
    "halal": 3,
    "halalNote": "Shariah-certified fund",
-   "price": 36.86,
-   "asOf": "Nov 17",
+   "price": 36.41,
+   "asOf": "Dec 17",
    "low52": 31.19,
    "high52": 37.95,
    "pe": null,
@@ -65,15 +65,15 @@
    "sum": "A calm, Canadian-dollar halal fund. No currency fee when you buy it.",
    "why": [
     "Trades in Canadian dollars, so you skip the 1.5% US currency fee each way.",
-    "Holds steady companies around the world and moves much less than tech.",
+    "Holds steady companies around the world and moves much less than tech. It only slipped from about $37.14 to $36.01 during the rough patch earlier this month, and it is already climbing back.",
     "Certified halal."
    ],
    "risk": [
-    "World markets fell hard on Friday. Taiwan dropped 6%, and Japan and Korea about 5% each, so expect it to be lower than the price shown.",
+    "It sits about 4% below its high, so it is not on sale anymore.",
     "Slow mover. Good for safety, weak for quick gains.",
-    "I could not confirm a close after Nov 17."
+    "Rising rates in Canada and the US can weigh on it like any stock fund."
    ],
-   "todo": "Still the one buy on this list, but only in small pieces. Split what you plan to put in into three or four buys over the next few weeks. Use a limit order (an order that only fills at your price or better) at or a little under the live price.",
+   "todo": "Still a buy, in small pieces. Keep splitting what you plan to put in into three or four buys over the next few weeks. Use a limit order at or a little under the live price.",
    "chartUrl": "https://www.tradingview.com/symbols/NEO-WSHR/"
   },
   {
@@ -100,11 +100,11 @@
     "Barely moves when stocks drop."
    ],
    "risk": [
-    "It sits close to its 52-week low. Bond yields dipped on Friday, which helps a bit, but a Fed rate hike on Dec 9 still looks very likely, and funds like this tend to slip when rates rise.",
+    "The Fed raised rates on Dec 9 and expects about two more hikes next year. Funds like this tend to slip when rates rise.",
     "US withholding tax takes 15% of the payouts inside an FHSA.",
-    "I could not confirm a close after Nov 17."
+    "I could not confirm a close after Nov 17, so the price shown is old."
    ],
-   "todo": "Only use it to park cash for income. It will not help a few-month profit goal, and rising rates are a headwind right now."
+   "todo": "Only use it to park cash for income. It will not help a few-month profit goal, and rising rates are still a headwind."
   },
   {
    "t": "SMH",
@@ -114,28 +114,29 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Passes Musaffa screen, not certified",
-   "price": 400.06,
-   "asOf": "Nov 20",
-   "low52": 315.05,
+   "price": 440.06,
+   "asOf": "Nov 27",
+   "low52": 338.06,
    "high52": 671.83,
-   "pe": 22.8,
+   "pe": 22.0,
    "beta": 1.8,
-   "earn": "2026-12-09",
-   "earnNote": "Broadcom, a big holding, reports Dec 9",
+   "earn": "2027-01-14",
+   "earnNote": "TSMC, a big holding, reports Jan 14",
    "target": null,
    "stop": 10,
    "signal": "wait",
    "sum": "The chip rebound trade without leverage, spread over 26 chip makers.",
    "why": [
-    "About 40% below its high, so there is room to recover once the selling stops.",
-    "Owning a basket means one company's bad news, like Nvidia's on Friday, hurts less than owning that stock alone."
+    "Chip stocks had their best two days since 2002 on Wednesday and Thursday. The main chip index rose about 6% and then about 8.7%.",
+    "Owning a basket means one company's bad news, like Nvidia's probes, hurts less than owning that stock alone.",
+    "Broadcom, a big holding, had strong earnings on Dec 9."
    ],
    "risk": [
-    "It lost about 18% last week, including about 11% on Friday. Chip stocks had their worst week since 2001.",
-    "It moves almost twice as much as the market. Nvidia's accounting questions, new US chip rules and a 6% drop in Taiwan all hit at once.",
-    "Broadcom, a big holding, reports Dec 9."
+    "It moves almost twice as much as the market. Chip stocks crashed in November, slid again into mid-December, and then shot up. That kind of whiplash can flip fast.",
+    "Nvidia, a top holding, still faces SEC, Justice Department and state probes.",
+    "The newest close I could confirm is Nov 27 ($440.06). It is likely quite different now, so check the live price."
    ],
-   "todo": "Keep waiting. A one-day bounce after a crash is common and often fades. Look again once chips stop making new lows for at least a week, and think about one share at most."
+   "todo": "Keep waiting. Two huge days are not a trend. Look again once chips can hold their gains for a couple of weeks, and think about one share at most."
   },
   {
    "t": "NVDA",
@@ -145,27 +146,27 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Passes S&P Shariah screen",
-   "price": 125.53,
-   "asOf": "Nov 20",
-   "low52": 125.53,
+   "price": 137.77,
+   "asOf": "Dec 17",
+   "low52": 119.11,
    "high52": 243.37,
-   "pe": 13.9,
-   "beta": 2.25,
+   "pe": 14.8,
+   "beta": 2.32,
    "earn": null,
-   "target": 247.76,
+   "target": 232.07,
    "stop": 12,
    "signal": "wait",
-   "sum": "The AI chip leader. The business is strong, but the stock is now under a legal and accounting cloud.",
+   "sum": "The AI chip leader. The business is strong, but the stock sits under a pile of legal questions.",
    "why": [
-    "Sales roughly doubled from a year ago to about $116 billion, and it expects about $130 billion next quarter.",
-    "Its price-to-earnings is about 14, which is cheap for a company growing this fast. That means you pay little for each dollar of profit."
+    "Reports say Anthropic is close to buying about $17 billion of its chips, and there are hopes the US will let it sell more to China.",
+    "Its price-to-earnings is about 15, which is cheap for a company growing this fast. That means you pay little for each dollar of profit."
    ],
    "risk": [
-    "It fell 14% on Friday to a new 52-week low, its worst day since January 2025. It lost about 23% last week.",
-    "Reuters says SEC staff (the US market watchdog) are looking at its accounting. California's attorney general also wants records about where its chips went. Neither means wrongdoing, but answers could take months.",
-    "Former CEO Jensen Huang faces closed-door interviews with Congress on Dec 1. It is up about 7% to 8% before Monday's open, but it swings more than twice as much as the market."
+    "It hit a new low of about $119 on Dec 15, then jumped about 16% in two days. It swings more than twice as much as the market.",
+    "Its Dec 9 filing said the SEC, the Justice Department, the Commerce Department and several states are investigating, and that its internal money controls were not working well. It says past results were still correct.",
+    "New York's attorney general is now asking what the board knew about CEO Jensen Huang's conduct and customer deals. None of this is proven, but answers could take months."
    ],
-   "todo": "Keep waiting. Cheap on paper doesn't help if the accounting questions get worse. Look again after the Dec 1 hearings and once there is clearer news from the SEC."
+   "todo": "Keep waiting. Cheap on paper doesn't help if the probes get worse. Look again once there is clearer news from the investigators."
   },
   {
    "t": "AVGO",
@@ -175,27 +176,27 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Passes FTSE Shariah screen",
-   "price": 304.41,
-   "asOf": "Nov 20",
-   "low52": 289.77,
+   "price": 389.07,
+   "asOf": "Dec 17",
+   "low52": 278.0,
    "high52": 495.0,
-   "pe": 38.9,
-   "beta": 1.51,
-   "earn": "2026-12-09",
-   "target": 529.24,
+   "pe": 41.8,
+   "beta": 1.5,
+   "earn": null,
+   "target": 502.07,
    "stop": 12,
    "signal": "wait",
-   "sum": "A big winner from custom AI chips, now about 39% below its high.",
+   "sum": "A big winner from custom AI chips. Strong earnings, and the stock is bouncing back.",
    "why": [
-    "Analysts' average target is far above the price.",
-    "It earns money from many tech customers, not only one chip type."
+    "Its Dec 9 earnings were strong: AI chip sales of $22.3 billion last quarter, and it raised its AI sales outlook for next year to $125 billion.",
+    "Analysts' average target is about 29% above the price."
    ],
    "risk": [
-    "It fell 12% on Friday and about 12% for the week. It held up better than chips early in the week but got caught in Friday's rout.",
-    "Its own earnings on Dec 9 are the next big test, about two weeks away.",
-    "One firm recently cut its target to $398, so not everyone agrees with the average target."
+    "It rose about 3% Wednesday and about 8% Thursday. Buying right after a jump like that often means paying a peak price.",
+    "Pricey against current profits, so bad news can hit it hard.",
+    "Chip stocks are still very jumpy."
    ],
-   "todo": "Keep waiting. Earnings are close and chips are very jumpy. Look again after Dec 9."
+   "todo": "Keep waiting. Earnings are done and they were good, so it's on the shortlist. Let the chip bounce prove itself for a couple of weeks first."
   },
   {
    "t": "AMD",
@@ -205,26 +206,26 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Passes FTSE Shariah screen",
-   "price": 424.39,
-   "asOf": "Nov 20",
+   "price": 507.17,
+   "asOf": "Dec 17",
    "low52": 188.22,
    "high52": 658.52,
-   "pe": 100.5,
-   "beta": 2.54,
+   "pe": 109.9,
+   "beta": 2.57,
    "earn": null,
-   "target": 657.74,
+   "target": 646.19,
    "stop": 14,
    "signal": "hold",
-   "sum": "Strong business, but the wildest stock on this list, and still facing a short seller.",
+   "sum": "Strong business, but the wildest stock on this list.",
    "why": [
-    "Record quarter on Nov 3, and analysts still mostly rate it a buy."
+    "Analysts still mostly rate it a buy, with an average target about 27% above the price."
    ],
    "risk": [
-    "It fell 13% on Friday and about 21% last week. On Thursday a short seller (an investor who bets a stock will fall) said AMD chip software showed up in products from a blacklisted Chinese server maker. AMD says the claims are wrong.",
-    "It moves two and a half times as much as the market.",
-    "Very expensive against current profits, so bad news hits it hard."
+    "It rose about 9% Wednesday and about 12% Thursday. It moves two and a half times as much as the market.",
+    "Very expensive against current profits, about 110 times earnings.",
+    "The short seller's claims from November about AMD software in a blacklisted Chinese server maker's products have not been settled. AMD says the claims are wrong."
    ],
-   "todo": "Skip it for now. A normal stop can't protect you on a stock that swings this much, and the China question needs to be answered first."
+   "todo": "Skip it for now. A normal stop can't protect you on a stock that swings this much."
   },
   {
    "t": "TSM",
@@ -234,28 +235,28 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Passes S&P Shariah screen",
-   "price": 318.71,
-   "asOf": "Nov 20",
-   "low52": 266.82,
+   "price": 330.97,
+   "asOf": "Dec 11",
+   "low52": 275.08,
    "high52": 487.47,
-   "pe": 21.8,
-   "beta": 1.23,
+   "pe": 22.5,
+   "beta": 1.24,
    "earn": "2027-01-14",
-   "target": 586.69,
+   "target": 590.09,
    "stop": 10,
    "signal": "wait",
    "sum": "Makes the chips for nearly every AI company, so it wins whoever leads.",
    "why": [
-    "Makes the chips almost every AI company needs, and it just reported a record month of sales.",
+    "November sales jumped 63.5% from a year ago on AI demand.",
     "Analysts' average target is far above the price.",
-    "Its Taiwan shares rose 1.5% on Monday, a small sign of calm."
+    "Its US shares rose about 7% on Thursday with the chip rally."
    ],
    "risk": [
-    "It fell 9.5% on Friday to $318.71. Taiwan's market lost 6% that day and had one of its worst weeks ever.",
-    "TSMC is halting some chip orders from Chinese customers as a new US rule kicks in.",
-    "Taiwan and US-China politics are a standing risk."
+    "Taiwan and US-China politics are a standing risk.",
+    "Chip stocks just had a huge two-day jump, and jumps like that can fade.",
+    "The newest close I could confirm is Dec 11 ($330.97), so it is likely higher now."
    ],
-   "todo": "Keep waiting. Look again once the price holds steady for a week and the chip rule news settles. Earnings are Jan 14."
+   "todo": "Keep waiting. Earnings are Jan 14, about four weeks away. Look again after that, or sooner if chips hold this week's gains."
   },
   {
    "t": "MSFT",
@@ -265,27 +266,27 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Held in SPUS (S&P Shariah screen)",
-   "price": 484.5,
-   "asOf": "Nov 20",
+   "price": 439.2,
+   "asOf": "Dec 17",
    "low52": 349.2,
    "high52": 559.15,
-   "pe": 26.6,
-   "beta": 1.05,
-   "earn": null,
-   "target": 636.12,
+   "pe": 22.9,
+   "beta": 1.06,
+   "earn": "2027-01-27",
+   "target": 636.55,
    "stop": 7,
    "signal": "wait",
-   "sum": "The steady one in big tech, but software stocks are still shaky.",
+   "sum": "The steady one in big tech, but its cloud has had a rough month.",
    "why": [
-    "About 13% below its high, a smaller drop than most of tech.",
-    "Moves about the same as the market, so the stop can be tighter."
+    "Its price-to-earnings fell to about 23, cheaper than it has been for a while.",
+    "It rose 4% on Thursday, and analysts' average target is far above the price."
    ],
    "risk": [
-    "It fell about 2.8% on Friday and about 7.5% last week.",
-    "Software stocks are still under pressure from fears that AI tools will replace some software.",
-    "One share is about $680 CAD, a big piece of a small account."
+    "Its Azure cloud had its second big outage in a month on Dec 14. One airline cancelled 270 flights.",
+    "It is about 21% below its high and dropped to about $428 on Dec 14 before bouncing.",
+    "Software stocks are still shaky on fears that AI tools will replace some software."
    ],
-   "todo": "Still wait. It held up better than most tech, but the whole market is in a correction. If it steadies for a few days after Wednesday's data, a limit order for one share is fair."
+   "todo": "Still wait. Earnings are Jan 27. Look again if it holds above about $430 for a couple of weeks, then a limit order for one share is fair."
   },
   {
    "t": "GOOGL",
@@ -295,28 +296,28 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Held in SPUS (S&P Shariah screen)",
-   "price": 265.29,
-   "asOf": "Nov 20",
-   "low52": 265.29,
+   "price": 279.92,
+   "asOf": "Dec 17",
+   "low52": 262.07,
    "high52": 408.61,
-   "pe": 15.0,
-   "beta": 1.23,
+   "pe": 14.6,
+   "beta": 1.2,
    "earn": null,
-   "target": 400.37,
+   "target": 392.16,
    "stop": 8,
    "signal": "wait",
-   "sum": "The cheapest big tech name against its profits, about 35% below its high.",
+   "sum": "The cheapest big tech name against its profits, about 31% below its high.",
    "why": [
     "Its price-to-earnings is about 15, which is low for a big tech company. That means you pay less for each dollar of profit.",
-    "Its income comes from ads and cloud, so it depends less on chip spending.",
-    "It owns a big stake in Anthropic, which is still above its IPO price."
+    "It jumped 5.2% on Thursday with the tech rally.",
+    "Its income comes from ads and cloud, so it depends less on chip spending."
    ],
    "risk": [
-    "It fell 2.7% on Friday and broke below its old 52-week low. It lost about 10% last week.",
-    "Cheap stocks can get cheaper when the whole market is selling.",
-    "Investors still worry about how much it is spending on AI."
+    "It closed at its lowest level in a year, about $263, on Dec 15. One good day doesn't end a slide.",
+    "Investors still worry about how much it is spending on AI.",
+    "Cheap stocks can get cheaper when the market turns."
    ],
-   "todo": "Keep waiting. It broke below the $271 level we were watching, so give it more time. Look again when it stops making new lows."
+   "todo": "Keep waiting. Look again if it stays above about $270 for a couple of weeks."
   },
   {
    "t": "AAPL",
@@ -326,25 +327,28 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Held in SPUS (S&P Shariah screen)",
-   "price": 342.56,
-   "asOf": "Nov 20",
+   "price": 328.73,
+   "asOf": "Dec 17",
    "low52": 243.42,
    "high52": 360.83,
-   "pe": 38.9,
-   "beta": 1.09,
-   "earn": null,
-   "target": 346.37,
+   "pe": 36.6,
+   "beta": 1.07,
+   "earn": "2027-01-28",
+   "target": 349.41,
    "stop": 7,
-   "signal": "hold",
-   "sum": "A safe haven lately, but priced near the top.",
+   "signal": "wait",
+   "sum": "Pulled back about 9% from its high. Closer to a fair entry, but still pricey.",
    "why": [
-    "Investors have treated it as a safe spot. It fell only 1.9% on Friday while the Nasdaq fell 5.3%, and only about 4% for the week."
+    "It has now dropped about 9% from its high, which is the pullback we said to watch for.",
+    "A bigger memory chip deal with Micron eased worries about its costs.",
+    "It snapped a six-day losing streak on Thursday."
    ],
    "risk": [
-    "Still only about 5% below its all-time high and right around analysts' average target.",
-    "Pricey against profits, so there is little room left for a few-month trade."
+    "Still pricey, about 37 times profits, and only about 6% below analysts' average target.",
+    "Bank of America warned that investors hiding in Apple could get hurt if the economy slows.",
+    "Earnings come Jan 28."
    ],
-   "todo": "Hold off. Put it on your list for a pullback of 8% or more."
+   "todo": "Moved from hold to wait. Let it show a few steady days after the six-day slide. If it holds around $325 to $330, one share with a limit order is fair before earnings."
   },
   {
    "t": "TSLA",
@@ -354,24 +358,24 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Held in SPUS (S&P Shariah screen)",
-   "price": 345.82,
-   "asOf": "Nov 20",
+   "price": 376.03,
+   "asOf": "Dec 17",
    "low52": 297.38,
    "high52": 498.83,
-   "pe": 396.4,
-   "beta": 1.74,
-   "earn": null,
-   "target": 412.48,
+   "pe": 413.1,
+   "beta": 1.71,
+   "earn": "2027-01-27",
+   "target": 408.23,
    "stop": 14,
    "signal": "hold",
    "sum": "A story stock. The price runs on headlines more than on profits.",
    "why": [
-    "About 31% below its high."
+    "About 25% below its high, and up 3.4% on Thursday."
    ],
    "risk": [
-    "It fell 7.6% on Friday and about 11% last week.",
-    "Extremely expensive against its profits.",
-    "It swings on headlines like robotaxi news, a possible SpaceX tie-up and China sales more than on actual profits."
+    "Talks to merge with SpaceX fell apart, and some big fans of the stock feel let down.",
+    "Extremely expensive, about 413 times profits.",
+    "It swings on headlines like robotaxi news and China more than on actual profits."
    ],
    "todo": "Skip for a planned, rule-based trade. Too unpredictable."
   },
@@ -383,26 +387,27 @@
    "cur": "USD",
    "halal": 1,
    "halalNote": "Screeners disagree. Check before buying",
-   "price": 560.84,
-   "asOf": "Nov 20",
+   "price": 703.8,
+   "asOf": "Dec 17",
    "low52": 520.26,
    "high52": 779.82,
-   "pe": 20.6,
-   "beta": 1.28,
-   "earn": null,
-   "target": 833.12,
+   "pe": 24.0,
+   "beta": 1.26,
+   "earn": "2027-01-27",
+   "target": 842.92,
    "stop": 9,
    "signal": "wait",
-   "sum": "Reasonably priced and about 28% below its high, but the halal status needs your own check.",
+   "sum": "Bounced back strongly, but the halal status needs your own check.",
    "why": [
-    "Fair price against profits, and analysts' target is well above today's price."
+    "Fair price against profits, about 24 times earnings, and analysts' target is about 20% above the price.",
+    "JPMorgan named it a top internet pick for 2027."
    ],
    "risk": [
     "Halal screeners do not all agree on Meta. Check Zoya or Musaffa first.",
-    "It fell 5.9% on Friday and about 13% last week. It is borrowing heavily to pay for AI.",
-    "Italy fined it about $887 million this month over how it used phone photos."
+    "It has already jumped about 25% from $561 in late November, so a lot of the bounce is done.",
+    "It is borrowing heavily to pay for AI. Earnings come Jan 27."
    ],
-   "todo": "Settle the halal question first. If it passes for you, look again once big tech stops sliding."
+   "todo": "Settle the halal question first. If it passes for you, wait for a calmer price after the big run."
   },
   {
    "t": "LLY",
@@ -412,25 +417,25 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Held in SPUS (S&P Shariah screen)",
-   "price": 1351.12,
-   "asOf": "Nov 19",
+   "price": 1374.86,
+   "asOf": "Dec 11",
    "low52": 850.51,
-   "high52": 1460.0,
-   "pe": 45.8,
-   "beta": 0.39,
+   "high52": 1475.25,
+   "pe": 44.6,
+   "beta": 0.4,
    "earn": null,
-   "target": 1463.4,
+   "target": 1509.59,
    "stop": 7,
    "signal": "hold",
    "sum": "The weight-loss drug leader, about 7% below a record high.",
    "why": [
-    "Not a tech stock, so it spreads your risk.",
-    "It usually moves much less than the market. It was about flat late on Friday while the S&P fell 3.7%."
+    "The FDA approved its Foundayo pill for type 2 diabetes on Dec 11, and the board approved a new $30 billion share buyback.",
+    "Not a tech stock, and it moves much less than the market, so it spreads your risk."
    ],
    "risk": [
-    "Health stocks are still under a cloud from the US Medicare audit plan. That fight could drag on until comments close in January.",
-    "Still expensive against profits and close to analysts' average target.",
-    "One share costs about $1,900 CAD. I could not confirm Friday's exact close, so the price shown is from Nov 19."
+    "Still expensive, about 45 times profits, and close to analysts' average target.",
+    "One share costs well over $1,800 CAD.",
+    "The newest close I could confirm is Dec 11."
    ],
    "todo": "Hold off. Too big for one share on a $10,000 account, and it hasn't pulled back much."
   },
@@ -442,26 +447,28 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Held in SPUS (S&P Shariah screen)",
-   "price": 270.47,
-   "asOf": "Nov 20",
-   "low52": 193.45,
-   "high52": 288.11,
-   "pe": 43.0,
+   "price": 258.48,
+   "asOf": "Dec 11",
+   "low52": 200.91,
+   "high52": 290.25,
+   "pe": 39.3,
    "beta": 0.2,
-   "earn": null,
-   "target": 279.41,
+   "earn": "2027-01-20",
+   "target": 284.67,
    "stop": 5,
-   "signal": "hold",
-   "sum": "A defensive stock that held up well in the selloff.",
+   "signal": "wait",
+   "sum": "A very calm health stock that has cooled off about 11% from its high.",
    "why": [
-    "Very calm. It rose 1.2% on Friday while the market fell 3.7%.",
-    "JPMorgan raised its target to $300 and Bank of America to $292, so some analysts see more room."
+    "It moves only a fifth as much as the market.",
+    "It pulled back from near its high, and analysts' average target is about 10% above the price.",
+    "It raised its 2026 sales and profit outlook in early December."
    ],
    "risk": [
-    "It is still near the top of its range and close to the average analyst target.",
-    "The talc lawsuits are still ongoing."
+    "The talc lawsuits are still ongoing.",
+    "Earnings come Jan 20.",
+    "The newest close I could confirm is Dec 11."
    ],
-   "todo": "Hold off. Good company, but you would still be buying near the top of its run."
+   "todo": "Moved from hold to wait. It's no longer sitting at the top. Check the live price, and look again after Jan 20 earnings or if it holds steady through the holidays."
   },
   {
    "t": "ABT",
@@ -471,27 +478,28 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Typically passes Shariah screens. Check before buying",
-   "price": 103.0,
-   "asOf": "Nov 20",
+   "price": 103.69,
+   "asOf": "Dec 17",
    "low52": 81.97,
-   "high52": 132.03,
-   "pe": 38.3,
+   "high52": 129.46,
+   "pe": 38.6,
    "beta": 0.54,
    "earn": null,
    "target": 119.6,
    "stop": 6,
-   "signal": "wait",
-   "sum": "A calm health care name about 22% below its high.",
+   "signal": "buy",
+   "sum": "A calm health care name about 20% below its high that has held steady for weeks.",
    "why": [
-    "Analysts' average target is about 16% above the price.",
-    "A discount without tech's wild swings, and it moves about half as much as the market.",
-    "A low share price means you can buy several shares and size the trade exactly."
+    "It has stayed between about $100 and $106 since late November, the range we were watching.",
+    "It raised its dividend for the 55th year in a row. RBC rates it a buy, and Morgan Stanley started coverage with a $119 target.",
+    "It moves about half as much as the market, and the low share price lets you buy a few shares and size the trade exactly."
    ],
    "risk": [
-    "It slipped 0.8% on Friday while health care as a group was about flat, so it is lagging its peers a little.",
-    "The US Medicare audit plan is still weighing on the health group, and that news is not settled."
+    "In October it cut its 2026 sales growth forecast to 6% from 7% and expects slower diabetes device sales.",
+    "It plans to spin off its nutrition business by the end of 2027. Big changes like that can bring surprises.",
+    "Earnings come in January, date not confirmed yet."
    ],
-   "todo": "Still wait. It is one of the steadier names here, so it is close. If it holds around $100 to $105 through Wednesday's data, buying a few shares would be fair."
+   "todo": "Moved from wait to buy. A few shares with a limit order around $103 to $104 is fair. Keep the stop in place, and check the earnings date before adding more."
   },
   {
    "t": "PG",
@@ -501,24 +509,25 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Typically passes Shariah screens. Check before buying",
-   "price": 171.72,
-   "asOf": "Nov 17",
+   "price": 171.84,
+   "asOf": "Dec 15",
    "low52": 137.62,
-   "high52": 173.02,
-   "pe": 25.6,
-   "beta": 0.36,
-   "earn": null,
-   "target": 177.83,
+   "high52": 178.24,
+   "pe": 25.9,
+   "beta": 0.33,
+   "earn": "2027-01-22",
+   "target": 178.57,
    "stop": 5,
    "signal": "hold",
    "sum": "Soap, diapers and razors. Steady, but near its high.",
    "why": [
-    "People buy its products in any economy, and it just raised its dividend for the 70th year in a row.",
-    "Household goods stocks were the only group to rise on Friday, up about 0.7%, as investors looked for safety."
+    "People buy its products in any economy, and it has raised its dividend for 70 years in a row.",
+    "Investors have used it as a safe spot. It hit a 52-week high close of $177.08 on Dec 8."
    ],
    "risk": [
-    "It closed at about $171.72 on Nov 17, close to its high. I could not confirm a US close since then.",
-    "It plans to cut 20% to 30% of its factory and supply jobs by 2030 as it adds automation. Big changes like that can bring surprises."
+    "Only about 4% below its high and close to analysts' average target, so there's little room for a short-term gain.",
+    "Its sales and profit only grew about 1% last fiscal year.",
+    "Earnings come Jan 22."
    ],
    "todo": "Hold off. Useful as a safe corner later, not as a profit trade now."
   },
@@ -530,27 +539,27 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Typically passes Shariah screens. Check before buying",
-   "price": 337.64,
-   "asOf": "Nov 18",
+   "price": 332.26,
+   "asOf": "Dec 14",
    "low52": 277.15,
    "high52": 397.63,
-   "pe": 23.0,
-   "beta": 1.0,
+   "pe": 23.1,
+   "beta": 0.91,
    "earn": null,
-   "target": 375.0,
+   "target": 375.66,
    "stop": 7,
    "signal": "wait",
-   "sum": "Beat forecasts last week, and a new CEO starts today, but the stock keeps drifting lower.",
+   "sum": "A new CEO and a 2027 top pick from one bank, but higher rates keep weighing on it.",
    "why": [
-    "Sales and profit came in a little above forecasts.",
-    "Fair price against profits, and older US homes need repairs."
+    "TD Cowen named it a best idea for 2027 with a $420 target.",
+    "Fair price against profits, and older homes need repairs."
    ],
    "risk": [
-    "The finance chief, Richard McPhail, takes over as CEO today. Leadership changes can bring new plans and surprises, and its outlook for the rest of the year was soft.",
-    "High rates slow home sales and big renovations, and a December Fed hike looks very likely.",
-    "I could not confirm a close after Nov 18, so the price shown is from then."
+    "The Fed raised rates again, and mortgage applications are falling. That slows home sales and big renovations.",
+    "It slipped from about $357 in early December to about $332. Growth guidance for its SRS contractor supply arm was cut.",
+    "The newest price I could confirm is Dec 14."
    ],
-   "todo": "Let the new CEO settle in and the market stop sliding before buying."
+   "todo": "Keep waiting. Let the rate picture calm down and the stock stop drifting lower before buying."
   },
   {
    "t": "LIN",
@@ -560,31 +569,31 @@
    "cur": "USD",
    "halal": 2,
    "halalNote": "Typically passes Shariah screens. Check before buying",
-   "price": 512.11,
-   "asOf": "Nov 18",
+   "price": 528.92,
+   "asOf": "Dec 4",
    "low52": 387.78,
    "high52": 548.2,
-   "pe": 34.2,
-   "beta": 0.68,
+   "pe": 35.1,
+   "beta": 0.66,
    "earn": null,
-   "target": 550.85,
+   "target": 557.2,
    "stop": 6,
    "signal": "wait",
    "sum": "Sells gases that factories and hospitals need every day. Quiet and steady.",
    "why": [
     "Calmer than the market, and nothing to do with the AI trade, so it spreads your risk.",
-    "It has raised its dividend for decades, which signals a stable business."
+    "Kepler Cheuvreux upgraded it to buy last month, and it has raised its dividend for decades."
    ],
    "risk": [
-    "The whole market is in a correction, so even quiet stocks can slip. I could not confirm a close after Nov 18, so the price shown is from then.",
-    "One share is about $720 CAD, and the gap to analysts' target is small, so expect slow gains."
+    "It was only about 4% below its high on Dec 4, and the gap to analysts' target is small, so expect slow gains.",
+    "The newest close I could confirm is Dec 4, so the price shown is two weeks old."
    ],
-   "todo": "Still wait. It is a fair first stock outside tech, but let the market find its footing first. If it holds steady after Wednesday's data, a limit order for one share a little under the last price is fair."
+   "todo": "Still wait. Check the live price first. If it has dipped closer to $510 to $520, a limit order for one share is fair."
   }
  ],
  "sources": [
-  "Prices: Nov 20 closes from Stock Analysis (GOOGL, AVGO, JNJ, ABT), Glass Desk and FXMAG (NVDA, AMD, SMH, TSLA, META, AAPL), Trefis and Techi (TSM). MSFT worked out from its Nov 19 close and Friday's reported 2.77% drop. LLY is the Nov 19 close from Stock Analysis. SPUS, WSHR, SPSK and PG carried from Nov 17, HD and LIN from Nov 18. P/E values adjusted to the new prices. ABT target, beta and P/E from Stock Analysis",
-  "Market news: Cappnotes, Glass Desk, STL.News, StockMarketWatch, FXMAG, Beinsure, Yahoo Finance, Techi, Nov 20 to 23, 2026",
+  "Prices: Dec 17 closes from Motley Fool (NVDA, MSFT, GOOGL, AAPL, META, TSLA), MarketChameleon (ABT) and Investing.com (WSHR, in CAD). AVGO and AMD worked out from their Dec 16 closes (Motley Fool) and Thursday's reported gains (Portfolio Terminal, Stock Titan). Older closes from Stock Analysis: SPUS, TSM, LLY, JNJ (Dec 11), LIN (Dec 4), SMH (Nov 27). PG Dec 15 from Motley Fool, HD Dec 14 from ClearThesis. SPSK carried from Nov 17. P/E, beta, 52-week ranges and targets from Stock Analysis, with P/E adjusted to the new prices",
+  "Market news: Motley Fool, Yahoo Finance, Centrino Capital, Portfolio Terminal, Stock Titan, Ken Macro, TechFlow, The Next Web, Crypto Briefing, Chase, JournalArta and the Bank of Canada, Dec 9 to 18, 2026",
   "Halal status: fund certificates, S&P and FTSE Shariah index holdings, Musaffa"
  ]
 }
